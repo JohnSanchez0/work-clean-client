@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined');
+
+:root {
+  --primary-color: #3713ec;
+  --background-light: #f6f6f8;
+  --background-dark: #131022;
+  --foreground-light: #111827;
+  --foreground-dark: #ffffff;
+  --card-light: #ffffff;
+  --card-dark: #1f2937;
+  --muted-light: #6b7280;
+  --muted-dark: #9ca3af;
+  --border-light: #e5e7eb;
+  --border-dark: #374151;
+  --font-display: 'Manrope', sans-serif;
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Sidebar principal */
+.worker-sidebar {
+  width: 16rem;
+  background-color: var(--card-light);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 43.75rem;
+  padding: 1rem;
+}
+
+.sidebar-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Header del sidebar */
+.sidebar-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.user-info {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.user-avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  flex-shrink: 0;
+}
+
+.user-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.user-name {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--foreground-light);
+  font-family: var(--font-display);
+}
+
+.user-role {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--muted-light);
+  font-family: var(--font-display);
+}
+
+/* Navegación */
+.sidebar-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+  text-align: left;
+  width: 100%;
+}
+
+.nav-item:hover {
+  background-color: var(--gray-100);
+}
+
+.nav-item.active {
+  background-color: rgba(55, 19, 236, 0.1);
+  color: var(--primary-color);
+}
+
+.nav-item.active .nav-label {
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+.nav-item.active .material-symbols-outlined {
+  color: var(--primary-color);
+}
+
+.nav-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--gray-700);
+  font-family: var(--font-display);
+  transition: color 0.2s;
+}
+
+.nav-item:hover .nav-label {
+  color: var(--foreground-light);
+}
+
+/* Footer del sidebar */
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.logout-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 5.25rem;
+  max-width: 30rem;
+  height: 2.5rem;
+  padding: 0 1rem;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.875rem;
+  line-height: 1.25;
+  letter-spacing: 0.015em;
+  font-family: var(--font-display);
+  transition: background-color 0.2s;
+}
+
+.logout-button:hover {
+  background-color: rgba(55, 19, 236, 0.9);
+}
+
+.button-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .worker-sidebar {
+    width: 100%;
+    min-height: auto;
+    box-shadow: none;
+    border-bottom: 1px solid var(--border-light);
+  }
+  
+  .sidebar-content {
+    flex-direction: row;
+    gap: 0.5rem;
+    overflow-x: auto;
+  }
+  
+  .nav-menu {
+    flex-direction: row;
+    gap: 0.25rem;
+  }
+  
+  .nav-item {
+    white-space: nowrap;
+    min-width: fit-content;
+  }
+  
+  .user-info {
+    flex-shrink: 0;
+  }
+  
+  .sidebar-footer {
+    margin-top: 0;
+    padding-top: 0;
+    flex-shrink: 0;
+  }
+  
+  .logout-button {
+    max-width: 8rem;
+  }
+}

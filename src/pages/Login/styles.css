@@ -1,0 +1,113 @@
+/* Variables CSS para la página de login */
+:root {
+  --primary-color: #3713ec;
+  --background-light: #f6f6f8;
+  --background-dark: #131022;
+  --foreground-light: #1f2937;
+  --foreground-dark: #f9fafb;
+  --card-light: #ffffff;
+  --card-dark: #1f1d2e;
+  --muted-light: #6b7280;
+  --muted-dark: #9ca3af;
+  --border-light: #e5e7eb;
+  --border-dark: #373447;
+  --font-display: 'Manrope', sans-serif;
+  --font-body: 'Noto Sans', sans-serif;
+}
+
+/* Contenedor principal de la página de login */
+.login-page-container {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  flex-direction: column;
+  overflow-x: hidden;
+  background-color: var(--background-light);
+  color: var(--foreground-light);
+}
+
+.login-page-content {
+  display: flex;
+  height: 100%;
+  flex-grow: 1;
+  flex-direction: column;
+}
+
+/* Header de la página de login */
+.login-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border-light);
+  padding: 1rem 2.5rem;
+  background-color: var(--card-light);
+}
+
+.login-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: bold;
+}
+
+.logo-icon {
+  height: 1.5rem;
+  width: 1.5rem;
+  color: var(--primary-color);
+}
+
+.brand-title {
+  letter-spacing: -0.025em;
+  font-weight: 800;
+  color: var(--foreground-light);
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.brand-title:hover {
+  opacity: 0.8;
+}
+
+.login-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Contenido principal de la página de login */
+.login-main-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background-light);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .login-header {
+    padding: 1rem;
+  }
+  
+  .login-header-brand {
+    font-size: 1rem;
+  }
+  
+  .logo-icon {
+    height: 1.25rem;
+    width: 1.25rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .login-header {
+    padding: 0.75rem;
+  }
+  
+  .login-header-brand {
+    gap: 0.5rem;
+  }
+}

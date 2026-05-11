@@ -1,0 +1,86 @@
+/* Botón de navegación GPS */
+.navigation-button-container {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.navigation-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  min-width: 200px;
+  justify-content: center;
+}
+
+.navigation-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.navigation-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.navigation-button .material-symbols-outlined {
+  font-size: 20px;
+}
+
+.navigation-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.navigation-button:disabled:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* Variantes de tamaño */
+.navigation-button-container.small .navigation-button {
+  padding: 8px 16px;
+  font-size: 14px;
+  min-width: 150px;
+}
+
+.navigation-button-container.large .navigation-button {
+  padding: 16px 32px;
+  font-size: 18px;
+  min-width: 250px;
+}
+
+/* Variantes de color */
+.navigation-button-container.primary .navigation-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.navigation-button-container.success .navigation-button {
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+}
+
+.navigation-button-container.warning .navigation-button {
+  background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navigation-button {
+    min-width: 150px;
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}

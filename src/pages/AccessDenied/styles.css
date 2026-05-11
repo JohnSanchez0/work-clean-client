@@ -1,0 +1,223 @@
+/* Importar fuentes de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Noto+Sans:wght@400;500;700;900&display=swap');
+
+/* Variables CSS para colores y tipografías */
+:root {
+  --primary-color: #3713ec;
+  --background-light: #f6f6f8;
+  --background-dark: #131022;
+  --foreground-light: #1f2937;
+  --foreground-dark: #f9fafb;
+  --card-light: #ffffff;
+  --card-dark: #1f1d2e;
+  --muted-light: #6b7280;
+  --muted-dark: #9ca3af;
+  --border-light: #e5e7eb;
+  --border-dark: #373447;
+  --font-display: 'Manrope', sans-serif;
+  --font-body: 'Noto Sans', sans-serif;
+  --zinc-500: #71717a;
+  --zinc-400: #a1a1aa;
+  --zinc-900: #18181b;
+}
+
+/* Reset y estilos base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-display);
+  background-color: var(--background-light);
+  color: var(--foreground-light);
+  line-height: 1.6;
+}
+
+/* Contenedor principal */
+.access-denied-container {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+.access-denied-content {
+  display: flex;
+  height: 100%;
+  flex-grow: 1;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border-light);
+  padding: 1rem 2.5rem;
+  background-color: var(--card-light);
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: bold;
+}
+
+.logo-icon {
+  height: 1.5rem;
+  width: 1.5rem;
+  color: var(--primary-color);
+}
+
+.brand-title {
+  letter-spacing: -0.025em;
+  font-weight: 800;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.brand-title:hover {
+  opacity: 0.8;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Contenido principal */
+.main-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.access-denied-section {
+  width: 100%;
+  max-width: 60rem;
+  margin: 0 auto;
+}
+
+.access-denied-container-inner {
+  display: flex;
+  justify-content: center;
+  padding: 1.25rem 0;
+}
+
+.access-denied-content-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 30rem;
+  width: 100%;
+}
+
+/* Icono de candado */
+.access-denied-icon {
+  color: var(--primary-color);
+  font-size: 9rem;
+  line-height: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lock-icon {
+  width: 9rem;
+  height: 9rem;
+  color: var(--primary-color);
+}
+
+/* Texto de error */
+.access-denied-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.access-denied-title {
+  color: var(--zinc-900);
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  margin: 0;
+  max-width: 30rem;
+}
+
+.access-denied-description {
+  color: var(--zinc-500);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  max-width: 30rem;
+  margin: 0;
+}
+
+/* Botón */
+.access-denied-button {
+  background-color: var(--primary-color);
+  color: white;
+  font-weight: bold;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  height: 2.5rem;
+  padding: 0 1rem;
+  min-width: 5.25rem;
+  max-width: 30rem;
+  width: 100%;
+}
+
+.access-denied-button:hover {
+  background-color: rgba(55, 19, 236, 0.9);
+}
+
+.button-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  letter-spacing: 0.015em;
+}
+
+/* Responsive design */
+@media (min-width: 768px) {
+  .access-denied-title {
+    font-size: 1.5rem;
+  }
+  
+  .access-denied-description {
+    font-size: 1rem;
+  }
+  
+  .main-content {
+    padding: 2rem 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .main-content {
+    padding: 2rem 5rem;
+  }
+}
+
+/* Modo oscuro deshabilitado - siempre usar modo claro */

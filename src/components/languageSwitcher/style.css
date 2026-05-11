@@ -1,0 +1,80 @@
+.language-switcher {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.lang-button {
+  background: transparent;
+  border: 1px solid var(--border-light, #e5e7eb);
+  color: var(--muted-light, #6b7280);
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.lang-button:hover {
+  background-color: var(--background-light, #f6f6f8);
+  color: var(--foreground-light, #1f2937);
+}
+
+.lang-button.active {
+  background-color: var(--primary-color, #3713ec);
+  color: white;
+  border-color: var(--primary-color, #3713ec);
+}
+
+.lang-button.active:hover {
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .language-switcher {
+    gap: 0.375rem;
+  }
+
+  .lang-button {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8125rem;
+    min-width: 2.25rem;
+    height: 2.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .language-switcher {
+    gap: 0.25rem;
+  }
+
+  .lang-button {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+    min-width: 2rem;
+    height: 2rem;
+    border-radius: 0.25rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .language-switcher {
+    gap: 0.25rem;
+  }
+
+  .lang-button {
+    padding: 0.25rem 0.375rem;
+    font-size: 0.6875rem;
+    min-width: 1.875rem;
+    height: 1.875rem;
+    border-radius: 0.25rem;
+  }
+}
